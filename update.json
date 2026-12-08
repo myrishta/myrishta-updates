@@ -1,16 +1,16 @@
 {
     "plugin": {
-        "version": "3.101.440",
-        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/3.101.440/myrishta-seo-helper-3.101.440.zip",
-        "sha256": "8c44adb081f0cdfd69a25bb0d4eeae9be8ecada3447db8921c8fa8546925d3ba",
-        "sig": "PASTE_SIGNATURE_HERE",
-        "notes": "Photo Guard: AI checks every profile photo and takes off nudity, couples, cartoons, screenshots and quote posters"
+        "version": "3.101.536",
+        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/myrishta-seo-helper-3.101.536.zip",
+        "sha256": "06a02e3733f57f85f6cf93c40d26c50063d80ab9722b53a93d4939c10c6515fb",
+        "sig": "KpIUrZTzGrtJ/amePIsq3TQ85mW6iu98xtLkAWuLmGWBzceZytsaWosCJHu/HeAxW6dKcB9MRcDUr6mMqhSjBQ==",
+        "notes": "MyRishta 3.101.536"
     },
     "theme": {
-        "version": "3.101.440",
-        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/3.101.440/myrishta-theme-3.101.440.zip",
-        "sha256": "df75de6a23d6e9c3eb2a9a23e50b556b28b6283a43f50e9923938bf3c3d71316",
-        "sig": "PASTE_SIGNATURE_HERE",
-        "notes": "Version kept in step with the plugin"
+        "version": "3.101.536",
+        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/myrishta-theme-3.101.536.zip",
+        "sha256": "76989503d8cd1006f5d8cd8dc817302502e55cf14f45e46cadbdd748ddd27eb0",
+        "sig": "gA0PCX0qjimenSkGplxiizCtIU3sF29s+oOO1ewgPoyBOAwp6jNQjaxgyKvy4KVhoL8vUfOnuarqm7S0Xo38Ag==",
+        "notes": "MyRishta 3.101.536"
     }
 }
