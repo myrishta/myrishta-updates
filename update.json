@@ -1,16 +1,16 @@
 {
     "plugin": {
-        "version": "3.101.552",
-        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/myrishta-seo-helper-3.101.552.zip",
-        "sha256": "160e195f5adb4254f302e65b4783b6ca9561e64ff369c42274ae288dac65c0e0",
-        "sig": "lugEOymBBKIKx06UlCimyTQ5ZhG5Iwq497ntgG2+ZWO6VcvcSroZB+wMPS5eMWf9EGGP2cxScxq4rXqmLVbQBQ==",
-        "notes": "MyRishta 3.101.552"
+        "version": "3.101.553",
+        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/myrishta-seo-helper-3.101.553.zip",
+        "sha256": "63cfdad55e2a0e13b62ad1d16ae3a19f2360a1467a3508ede18e11b94e81bb6b",
+        "sig": "qRTJw51Yfg8A1/JFQd6Z1fuHTKKjByQifzVjrWrOp2LsIPIdymDEVH6dnLFtCOE3EHgklWL+4LxULubIEEWqCA==",
+        "notes": "MyRishta 3.101.553"
     },
     "theme": {
-        "version": "3.101.552",
-        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/myrishta-theme-3.101.552.zip",
-        "sha256": "a1f091e7267d6a9a926f3604f39a7e3a539b5528175396f5b8fbfc468faa047e",
-        "sig": "nw7pX57rk+LGKJloL5LWySp2GM1pFrzlSIPFMOPpaIaAKTIDMmKS5HuDJ2xxm7pHEppJgaPjDu5jWImZf86PAg==",
-        "notes": "MyRishta 3.101.552"
+        "version": "3.101.553",
+        "zip": "https://raw.githubusercontent.com/myrishta/myrishta-updates/main/releases/myrishta-theme-3.101.553.zip",
+        "sha256": "a4c7772608697c590f5a7c53c04c2549f76a5313b109b6d00c3f4390e53c337d",
+        "sig": "VqiAbpJaY98XioyF343dQ7lqesY2TLtfpo4HVobEdqMuOAl0bOxUi3N8L+9MP1F6J0aNVUjPNdhVaxJziGEEDA==",
+        "notes": "MyRishta 3.101.553"
     }
 }
